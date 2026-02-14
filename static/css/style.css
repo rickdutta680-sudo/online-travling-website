@@ -1,0 +1,18 @@
+.package{
+	height:auto;
+	background-color: ;
+	margin-top: 10px;
+}
+.p1{
+	height: 350px;
+	border-radius: 10px;
+}
+.p1 img{
+	height: 250px;
+	width: 250px;
+	border-radius: 50%;
+}
+.p1 span{
+	color: blue !important;
+	text-align:center;
+}
